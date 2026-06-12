@@ -1,0 +1,15 @@
+node_modules/
+app/frontend/node_modules/
+data/
+logs/
+exports/
+*.sqlite
+*.sqlite-*
+*.db
+*.log
+*.jsonl
+.env
+.env.*
+dist/
+.DS_Store
+Thumbs.db

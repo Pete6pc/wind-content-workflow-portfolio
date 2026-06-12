@@ -1,0 +1,44 @@
+{
+  "organizationName": "某行业协会内容运营部",
+  "accountName": "行业公众号示例账号",
+  "desktopOutputDir": "",
+  "model": {
+    "provider": "openai_compatible",
+    "apiBase": "https://api.deepseek.com/v1",
+    "model": "deepseek-v4-pro",
+    "apiKey": "",
+    "temperature": 0.2
+  },
+  "research": {
+    "tavilyEnabled": true,
+    "tavilyApiKey": "",
+    "tavilySearchDepth": "advanced",
+    "tavilyMaxResults": 8
+  },
+  "network": {
+    "lanAccess": false,
+    "host": "127.0.0.1"
+  },
+  "rules": {
+    "tone": "权威、专业、准确、严谨、不浮夸；服务会员单位，避免协会背书式商业宣传。",
+    "forbiddenWords": [
+      "震撼",
+      "唯一",
+      "绝对",
+      "遥遥领先",
+      "官方推荐",
+      "协会推荐",
+      "权威认证",
+      "第一品牌",
+      "最强",
+      "颠覆"
+    ],
+    "riskRules": [
+      "未确认项目数据不得直接写成事实结论",
+      "会员单位内容必须保留公开来源",
+      "避免协会背书式商业宣传",
+      "内部资料默认不得自动进入正文",
+      "企业动态应作为行业信息呈现，不表达采购建议或产品推荐"
+    ]
+  }
+}

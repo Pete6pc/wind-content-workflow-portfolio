@@ -1,0 +1,90 @@
+[
+  {
+    "id": "weekly_overview",
+    "label": "周报综合",
+    "query": "本周 风电装备 风电机组 风电叶片 齿轮箱 变流器 主轴轴承 政策 标准 项目 招标",
+    "domains": ["cweea.com.cn", "cnenergynews.cn", "fd.bjx.com.cn", "mwind.in-en.com"],
+    "column": "weekly",
+    "enabled": true
+  },
+  {
+    "id": "weekly_policy",
+    "label": "官方政策",
+    "query": "国家能源局 国家发展改革委 风电 装备 政策 标准 认证 通知 本周",
+    "domains": ["nea.gov.cn", "ndrc.gov.cn", "cweea.com.cn"],
+    "column": "policy_standard",
+    "enabled": true
+  },
+  {
+    "id": "weekly_association",
+    "label": "协会动态",
+    "query": "风能产业网 风电装备 行业要闻 企业动态 项目建设 招标信息 本周",
+    "domains": ["cweea.com.cn"],
+    "column": "weekly",
+    "enabled": true
+  },
+  {
+    "id": "weekly_aftermarket",
+    "label": "后市场技术",
+    "query": "风电后市场 风电运维 风电设备 叶片 齿轮箱 变流器 技术 报告",
+    "domains": ["cweea.com.cn", "cnenergynews.cn", "fd.bjx.com.cn", "mwind.in-en.com"],
+    "column": "industry_chain",
+    "enabled": true
+  },
+  {
+    "id": "member_updates",
+    "label": "会员单位动态",
+    "query": "风电装备 企业动态 重大项目 技术成果 风电机组 叶片 齿轮箱 变流器",
+    "domains": ["cweea.com.cn", "cnenergynews.cn", "fd.bjx.com.cn", "mwind.in-en.com"],
+    "column": "member_updates",
+    "enabled": true
+  },
+  {
+    "id": "policy_standard",
+    "label": "政策标准",
+    "query": "风电装备 风电机组 政策 标准 认证 国家能源局 国家发展改革委",
+    "domains": ["nea.gov.cn", "ndrc.gov.cn", "cweea.com.cn", "std.samr.gov.cn", "openstd.samr.gov.cn", "samr.gov.cn"],
+    "column": "policy_standard",
+    "enabled": true
+  },
+  {
+    "id": "projects",
+    "label": "项目招投标",
+    "query": "风电装备 风电机组 招标 中标 项目 装机 并网 风电场",
+    "domains": ["cweea.com.cn", "fd.bjx.com.cn", "mwind.in-en.com", "ggzy.gov.cn", "cebpubservice.com"],
+    "column": "projects",
+    "enabled": true
+  },
+  {
+    "id": "reports",
+    "label": "技术报告",
+    "query": "风电装备 技术 报告 白皮书 论文 风电叶片 齿轮箱 变流器 主轴轴承",
+    "domains": ["cweea.com.cn", "cnenergynews.cn", "fd.bjx.com.cn", "mwind.in-en.com"],
+    "column": "reports",
+    "enabled": true
+  },
+  {
+    "id": "events",
+    "label": "会议活动",
+    "query": "风电装备 会议 论坛 培训 展会 通知 风能产业网",
+    "domains": ["cweea.com.cn", "cnenergynews.cn", "fd.bjx.com.cn", "mwind.in-en.com"],
+    "column": "events",
+    "enabled": true
+  },
+  {
+    "id": "industry_chain",
+    "label": "产业链动态",
+    "query": "风电装备 供应链 风电叶片 齿轮箱 发电机 变流器 塔筒 主轴轴承",
+    "domains": ["cweea.com.cn", "cnenergynews.cn", "fd.bjx.com.cn", "mwind.in-en.com"],
+    "column": "industry_chain",
+    "enabled": true
+  },
+  {
+    "id": "international",
+    "label": "国际动态",
+    "query": "国际 风电装备 海上风电 风电机组 供应链 WindEurope GWEC",
+    "domains": ["cweea.com.cn", "cnenergynews.cn", "fd.bjx.com.cn", "mwind.in-en.com"],
+    "column": "international",
+    "enabled": true
+  }
+]

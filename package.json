@@ -1,0 +1,20 @@
+{
+  "name": "wind-workflow-v4",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "description": "风能装备公众号工作流 V4 本地服务",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node src/server.js --check",
+    "scheduled-collect": "node src/server.js --scheduled-collect",
+    "backup-db": "node src/backupDatabase.js",
+    "build-customer-guide": "node scripts/build-customer-guide-pdf.mjs",
+    "build-deepseek-api-guide": "node scripts/build-deepseek-api-guide-pdf.mjs",
+    "build-tavily-api-guide": "node scripts/build-tavily-api-guide-pdf.mjs",
+    "build-weekly-draft-guide": "node scripts/build-weekly-draft-guide-pdf.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
